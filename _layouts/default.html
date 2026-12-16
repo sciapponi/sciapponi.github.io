@@ -1,60 +1,39 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    {% seo %}
-
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <!--[if lt IE 9]>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-    <![endif]-->
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-    {% include head-custom.html %}
-    <!-- end custom head snippets -->
+    <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | default: site.description }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   </head>
   <body>
-    <div class="wrapper">
-      <header>
-        <h1><a href="{{ '/' | relative_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-
-        {% if site.author.avatar %}
-        <img class="site-avatar" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | default: site.title }}" style="width:96px; height:96px; object-fit:cover; border-radius:50%; margin:10px 0;" />
-        {% endif %}
-
-        {% if site.description %}
-        <p>{{ site.description }}</p>
-        {% endif %}
-
-        <p class="site-contact" style="margin-top:6px;">
-          {% assign has_prev = false %}
-          {% if site.author.email %}
-            <a href="mailto:{{ site.author.email }}">Email</a>{% assign has_prev = true %}
-          {% endif %}
-          {% if site.author.linkedin %}
-            {% if has_prev %} · {% endif %}<a href="{{ site.author.linkedin }}">LinkedIn</a>{% assign has_prev = true %}
-          {% endif %}
-          {% if site.github.owner_url %}
-            {% if has_prev %} · {% endif %}<a href="{{ site.github.owner_url }}">GitHub</a>
-          {% endif %}
-        </p>
-
-        {% if site.repository %}
-        <p class="view"><a href="https://github.com/{{ site.repository }}">View the Project on GitHub <small>{{ site.repository }}</small></a></p>
-        {% endif %}
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>home</a>
+          <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects' %} aria-current="page"{% endif %}>projects</a>
+          <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications' %} aria-current="page"{% endif %}>publications</a>
+          <a href="{{ '/showcases/' | relative_url }}"{% if page.url contains '/showcases' %} aria-current="page"{% endif %}>showcases</a>
+        </nav>
       </header>
-      <section>
+
+      <main class="page-content">
         {{ content }}
-      </section>
-      <footer>
-        {% if site.github.owner_url and site.github.owner_name %}
-        <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
-        {% endif %}
-        <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-links">
+          {% if site.author.email %}<a href="mailto:{{ site.author.email }}">email</a>{% endif %}
+          {% if site.author.github %}<a href="{{ site.author.github }}">github</a>{% endif %}
+          {% if site.author.linkedin %}<a href="{{ site.author.linkedin }}">linkedin</a>{% endif %}
+        </div>
+        <p class="footer-note">Stefano Ciapponi · Trento, Italy</p>
       </footer>
     </div>
-    <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
   </body>
-  </html>
+</html>

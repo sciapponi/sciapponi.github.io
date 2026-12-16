@@ -1,11 +1,21 @@
-remote_theme: pages-themes/minimal@v0.2.0
-plugins:
-- jekyll-remote-theme
 title: Stefano Ciapponi
-description: Signal Processing researcher and engineer
-repository: sciapponi/sciapponi.github.io
+description: Signal processing researcher and engineer
+url: "https://sciapponi.github.io"
+baseurl: ""
 author:
   name: "Stefano Ciapponi"
   email: "stefano.sc.ciapponi@gmail.com"
   avatar: "/resources/img/avatar.jpg"
   linkedin: "https://www.linkedin.com/in/stefano-ciapponi-3040b9201"
+  github: "https://github.com/sciapponi"
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - script.py
+  - Gemfile
+  - Gemfile.lock
+  - _site
+  - AGENTS.md

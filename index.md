@@ -1,84 +1,75 @@
 ---
 layout: default
 title: Home
+permalink: /
 ---
 
-# Stefano Ciapponi
+<div class="intro">
+  <p class="meta-line">signal processing / edge ai / conservation tech</p>
+  <h1>Stefano Ciapponi</h1>
+  <p class="lead">I build end-to-end signal processing systems for resource-constrained devices, with a focus on bioacoustics, embedded audio, and efficient neural inference.</p>
+  <p class="prose">I am a Signal Processing Researcher at Fondazione Bruno Kessler (FBK) and a PhD candidate at the University of Trento. My work sits between algorithm design and deployment: models, DSP, and systems that need to run in the field.</p>
+  <p class="inline-links">
+    <a href="mailto:{{ site.author.email }}">email</a>
+    <a href="{{ site.author.github }}">github</a>
+    <a href="{{ site.author.linkedin }}">linkedin</a>
+  </p>
+</div>
 
-Signal Processing Researcher & PhD Candidate specializing in algorithm-system co-design for edge computing systems. I develop end-to-end solutions for temporal signals in edge computing scenarios, with a focus on bioacoustics conservation technology.
+## current roles
 
+<ul class="plain-list">
+  <li><span class="muted">FBK</span> — Signal Processing Researcher</li>
+  <li><span class="muted">University of Trento</span> — PhD Candidate, Electrical and Computer Engineering</li>
+  <li><span class="muted">University of Trento</span> — Teaching Assistant, Introduction to Computer Programming (C++) and Computer Architectures</li>
+</ul>
 
+## research focus
 
-## Current Roles
+<div class="prose">
+  <p>Algorithm-system co-design for temporal signals on edge hardware. Current work includes on-device bioacoustic monitoring, neural audio codec evaluation for low-resource pipelines, and compact neural vocoders for embedded speech synthesis.</p>
+</div>
 
-- **Signal Processing Researcher** @ Fondazione Bruno Kessler (FBK)
-- **PhD Candidate** @ University of Trento
-- **Teaching Assistant** @ University of Trento
-  - Introduction to Computer Programming (C++)
-  - Computer Architectures
+## selected work
 
-## Research & Projects
+<div class="entry-list">
+  <article class="entry">
+    <p class="entry-meta">2025 / conservation technology / ICASSP 2026</p>
+    <h3><a href="https://arxiv.org/abs/2509.20103">WrenNet: Enabling Multi-Species Bird Classification on Low-Power Bioacoustic Loggers</a></h3>
+    <p>Species-aware bird classification for resource-constrained acoustic monitoring devices, with a semi-learnable DDSP frequency-warping front end and deployment-oriented efficiency constraints.</p>
+    <p class="entry-links">
+      <a href="https://arxiv.org/abs/2509.20103">paper</a>
+      <a href="https://github.com/wren-framework/wrennet">code</a>
+      <a href="{{ '/projects/#wrennet' | relative_url }}">notes</a>
+    </p>
+  </article>
 
-### Conservation Technology
+  <article class="entry">
+    <p class="entry-meta">2025 / human-centered audio / EUSIPCO 2025</p>
+    <h3><a href="https://ieeexplore.ieee.org/document/11226634">Exploiting Neural Audio Codecs</a></h3>
+    <p>Evaluation of neural audio codecs for edge-to-gateway compression, with real-time operation on Raspberry Pi 3B+ and downstream intent classification / ASR tasks.</p>
+    <p class="entry-links">
+      <a href="https://ieeexplore.ieee.org/document/11226634">paper</a>
+      <a href="https://github.com/Exploiting-NACs">code</a>
+      <a href="{{ '/projects/#nacs' | relative_url }}">notes</a>
+    </p>
+  </article>
 
-#### [Enabling Multi-Species Bird Classification on Low-Power Bioacoustic Loggers (WrenNet)](https://arxiv.org/abs/2509.20103)
-Species-aware bird classifier for resource-constrained acoustic monitoring devices.
-- **Achievement**: Efficient species classification on AudioMoth devices, **Accepted at ICASSP 2026!**
-- **Key Features**: 
-  - Fancy DDSP semi-learnable frequency warping.
-  - 16x more efficient on RPi3 compared to Birdnet.
-  - Works on Audiomoth!
-- **[Paper](https://arxiv.org/abs/2509.20103)**
-- **[Repository](https://github.com/wren-framework/wrennet)**
-  
-### Human-Centered Audio Processing
+  <article class="entry">
+    <p class="entry-meta">2023 / embedded audio</p>
+    <h3><a href="{{ '/tinyvocos-companion/' | relative_url }}">TinyVOCOS: Neural Vocoders on MCUs</a></h3>
+    <p>A compact neural vocoder architecture for microcontroller deployment, exploring quality and resource trade-offs for edge speech synthesis.</p>
+    <p class="entry-links">
+      <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
+      <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
+    </p>
+  </article>
+</div>
 
-#### [Exploiting NACs](https://github.com/Exploiting-NACs)
-Research on Neural Audio Codec optimization for edge to gateway compression.
-- **Achievement**: Real-time audio compression on RPi 3B+ with downstream Intent Classification and ASR
-- **[GitHub Organization](https://github.com/Exploiting-NACs)**
-- **[Paper]([https://cmsworkshops.com/EUSIPCO2025/view_paper.php?PaperNum=1275](https://ieeexplore.ieee.org/document/11226634))**
+## education
 
-#### [TinyVOCOS](tinyvocos-companion)
-Neural vocoder optimized for MCU deployment, showcasing efficient speech synthesis at the edge.
-- **Achievement**: Successfully runs on Arm Cortex M7 MCUs
-- **Technologies**: Neural Networks, MCUs, Edge Computing
-- **[Project Details →](tinyvocos-companion)**
-- **[Paper](https://ieeexplore.ieee.org/document/10704173/keywords#keywords)**
-
-
-
-
-
-## Expertise
-
-- **Core Skills**: Signal Processing, Edge Computing, Neural Networks
-- **Programming**: C++, Assembly Language, Python
-- **Systems**: Embedded Systems, MCUs, Distributed Computing
-- **Languages**: Italian (Native), English (Native/Bilingual)
-
-## Education
-
-- **PhD** in Electrical and Computer Engineering, University of Trento (2023-2026)
-- **MS** in Information and Computer Engineering, University of Bologna (2021-2023)
-- **BS** in Computer Science, University of Milano-Bicocca (2018-2021)
-
-## Publications
-
-- **Enabling Multi-Species Bird Classification on Low-Power Bioacoustic Loggers (PREPRINT)** (2025)
-  - Conservation Technology
-  - [arXiv Preprint](https://arxiv.org/abs/2509.20103)
-
-- **TinyVOCOS: Neural Vocoders on MCUs** (2023)
-  - Human-Centered Audio Processing
-  - [IEEE Publication](https://ieeexplore.ieee.org/document/10704173/keywords#keywords)
-  - [Project Details](tinyvocos-companion)
-
-- **Exploiting Neural Audio Codecs** (2025)
-  - Human-Centered Audio Processing
-  - Published at EUSIPCO 2025
-  - [Paper](https://cmsworkshops.com/EUSIPCO2025/view_paper.php?PaperNum=1275)
-  - [View Paper](https://ieeexplore.ieee.org/document/10704173/keywords#keywords)
-
-
-<!-- Contact moved to header -->
+<ul class="plain-list">
+  <li><span class="muted">2023–2026</span> — PhD, Electrical and Computer Engineering, University of Trento</li>
+  <li><span class="muted">2021–2023</span> — MS, Information and Computer Engineering, University of Bologna</li>
+  <li><span class="muted">2018–2021</span> — BS, Computer Science, University of Milano-Bicocca</li>
+</ul>
