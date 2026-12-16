@@ -100,6 +100,11 @@ h2 {
   letter-spacing: 0.02em;
 }
 
+h2::before {
+  content: "> ";
+  color: var(--accent);
+}
+
 h3 {
   font-size: 1.02rem;
   margin-bottom: 0.35rem;
@@ -193,6 +198,12 @@ blockquote {
   text-decoration: none;
 }
 
+.site-nav a::before {
+  content: "/";
+  color: var(--accent);
+  margin-right: 0.1rem;
+}
+
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
   color: var(--text);
@@ -218,6 +229,11 @@ blockquote {
   color: var(--text);
   max-width: 65ch;
   margin-bottom: 1.5rem;
+}
+
+.lead::before {
+  content: "» ";
+  color: var(--accent);
 }
 
 .meta-line {
@@ -259,6 +275,11 @@ blockquote {
   max-width: 65ch;
 }
 
+.intro .meta-line::before {
+  content: "// ";
+  color: var(--accent);
+}
+
 .section-note {
   color: var(--muted);
   max-width: 65ch;
@@ -291,6 +312,11 @@ blockquote {
   line-height: 1.7;
 }
 
+.entry-meta::before {
+  content: "# ";
+  color: var(--accent);
+}
+
 .entry p {
   max-width: 65ch;
 }
@@ -307,6 +333,47 @@ blockquote {
 
 .entry-links a {
   margin-right: 1rem;
+  white-space: nowrap;
+}
+
+.entry-links a::before,
+.footer-links a::before,
+a.back-link::before {
+  display: inline-block;
+  margin-right: 0.35rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.entry-links a[href*="github"]::before,
+.footer-links a[href*="github"]::before {
+  content: "<>";
+}
+
+.entry-links a[href*="arxiv"]::before,
+.entry-links a[href*="ieee"]::before,
+.entry-links a[href$=".pdf"]::before {
+  content: "[]";
+}
+
+.entry-links a[href*="notes"]::before,
+.entry-links a[href*="project"]::before,
+.entry-links a[href*="/projects/#"]::before,
+.entry-links a[href*="companion"]::before {
+  content: "->";
+}
+
+.entry-links a[href^="mailto:"]::before,
+.footer-links a[href^="mailto:"]::before {
+  content: "@";
+}
+
+.footer-links a[href*="linkedin"]::before {
+  content: "in";
+}
+
+a.back-link::before {
+  content: "<-";
 }
 
 .muted {
@@ -322,6 +389,11 @@ blockquote {
   padding: 0.35rem 0;
 }
 
+.plain-list li::before {
+  content: "- ";
+  color: var(--accent);
+}
+
 .inline-links {
   font-size: 0.84rem;
   color: var(--muted);
@@ -330,6 +402,38 @@ blockquote {
 
 .inline-links a {
   margin-right: 1rem;
+  white-space: nowrap;
+}
+
+.inline-links a::before {
+  content: "@";
+  color: var(--muted);
+  margin-right: 0.35rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.inline-links a[href*="github"]::before {
+  content: "<>";
+}
+
+.inline-links a[href*="linkedin"]::before {
+  content: "in";
+}
+
+.inline-links a[href^="mailto:"]::before {
+  content: "@";
+}
+
+.inline-links a[href*="arxiv"]::before,
+.inline-links a[href*="ieee"]::before,
+.inline-links a[href*="paper"]::before {
+  content: "[]";
+}
+
+.entry > p:not([class])::before {
+  content: "¶ ";
+  color: var(--muted);
 }
 
 .prose {
@@ -341,9 +445,25 @@ blockquote {
   max-width: 65ch;
 }
 
+.prose > p::before,
+p.prose::before {
+  content: "¶ ";
+  color: var(--accent);
+}
+
+.section-note::before {
+  content: "~ ";
+  color: var(--accent);
+}
+
 .note {
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.note::before {
+  content: "* ";
+  color: var(--accent);
 }
 
 .callout {
@@ -442,6 +562,11 @@ figcaption {
   margin: 0;
   font-size: 0.76rem;
   color: var(--muted);
+}
+
+.footer-note::before {
+  content: ":: ";
+  color: var(--accent);
 }
 
 .empty-state {

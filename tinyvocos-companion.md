@@ -4,18 +4,18 @@ title: "TinyVOCOS Project"
 permalink: /tinyvocos-companion
 ---
 
-[← Back to Home](.)
+<a class="back-link" href="{{ '/' | relative_url }}">back to home</a>
 
 # TinyVOCOS Companion Website
 
 Authors: Stefano Ciapponi, Francesco Paissan, Alberto Ancilotto, Elisabetta Farella <br>
 Email: sciapponi@fbk.eu, fpaissan@fbk.eu, aancilotto@fbk.eu, efarella@fbk.eu
 
-## Publication
+## publication
 
 S Ciapponi, F Paissan, A Ancilotto, E Farella. "TinyVocos: Neural Vocoders on MCUs." 2024 IEEE 5th International Symposium on the Internet of Sounds (IS2), 1-10.
 
-## Abstract
+## abstract
 
 Neural vocoders convert time-frequency representations, such
 as mel-spectrograms, into corresponding time representations. <br>
@@ -37,7 +37,7 @@ best performing model achieving a MOS score of 3.95/5, while
 utilizing 1.5MiB of Flash and 517KiB of ram and consuming 252
 mW for a 1s audio clip inference.
 
-## Exported Audio
+## exported audio
 
 ### LibriTTS
 
