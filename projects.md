@@ -19,6 +19,7 @@ permalink: /projects/
       <a href="https://arxiv.org/abs/2509.20103">paper</a>
       <a href="https://github.com/wren-framework/wrennet">code</a>
     </p>
+    <p class="note">Publication: ICASSP 2026.</p>
   </article>
 
   <article class="entry" id="nacs">
@@ -29,15 +30,17 @@ permalink: /projects/
       <a href="https://ieeexplore.ieee.org/document/11226634">paper</a>
       <a href="https://github.com/Exploiting-NACs">code</a>
     </p>
+    <p class="note">Publication: EUSIPCO 2025.</p>
   </article>
 
   <article class="entry" id="tinyvocos">
     <p class="entry-meta">2023–2024 · embedded audio · neural vocoders / MCUs</p>
-    <h3>TinyVOCOS</h3>
+    <h3>TinyVocos</h3>
     <p>A scalable neural vocoder architecture for small-footprint edge devices. The project investigates the quality/performance trade-off for speech synthesis on microcontrollers, with attention to memory, latency, and power.</p>
     <p class="entry-links">
       <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
       <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
     </p>
+    <p class="note">Publication: 2024 IEEE 5th International Symposium on the Internet of Sounds (IS2).</p>
   </article>
 </div>

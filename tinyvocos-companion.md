@@ -11,6 +11,10 @@ permalink: /tinyvocos-companion
 Authors: Stefano Ciapponi, Francesco Paissan, Alberto Ancilotto, Elisabetta Farella <br>
 Email: sciapponi@fbk.eu, fpaissan@fbk.eu, aancilotto@fbk.eu, efarella@fbk.eu
 
+## Publication
+
+S Ciapponi, F Paissan, A Ancilotto, E Farella. "TinyVocos: Neural Vocoders on MCUs." 2024 IEEE 5th International Symposium on the Internet of Sounds (IS2), 1-10.
+
 ## Abstract
 
 Neural vocoders convert time-frequency representations, such

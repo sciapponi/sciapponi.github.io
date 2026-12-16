@@ -7,8 +7,8 @@ permalink: /
 <div class="intro">
   <p class="meta-line">signal processing / conservation tech / embedded systems</p>
   <h1>Stefano Ciapponi</h1>
-  <p class="lead">I build end-to-end signal processing systems for resource-constrained devices, with a focus on bioacoustics, embedded audio, and efficient neural inference.</p>
-  <p class="prose">I am a Signal Processing Researcher at Fondazione Bruno Kessler (FBK) and a PhD candidate at the University of Trento. My work sits between algorithm design and deployment: models, DSP, and systems that need to run in the field.</p>
+  <p class="lead">TL;DR I design tech tools for environmental scientists</p>
+  <p class="prose">I’m a Signal Processing Researcher focused on building sensing and cyber-physical systems for environmental and scientific research. I work on ecoacoustics, algorithm design, embedded deployments, and multi-node information fusion. I like turning ideas into reliable tools that scientists can use in the field. I also enjoy designing research that works within real-world constraints.</p>
   <p class="inline-links">
     <a href="mailto:{{ site.author.email }}">email</a>
     <a href="{{ site.author.github }}">github</a>
@@ -34,7 +34,7 @@ permalink: /
 
 <div class="entry-list">
   <article class="entry">
-    <p class="entry-meta">2025 / conservation technology / ICASSP 2026</p>
+    <p class="entry-meta">2026 / conservation technology / ICASSP 2026</p>
     <h3><a href="https://arxiv.org/abs/2509.20103">WrenNet: Enabling Multi-Species Bird Classification on Low-Power Bioacoustic Loggers</a></h3>
     <p>Species-aware bird classification for resource-constrained acoustic monitoring devices, with a semi-learnable DDSP frequency-warping front end and deployment-oriented efficiency constraints.</p>
     <p class="entry-links">
@@ -56,13 +56,23 @@ permalink: /
   </article>
 
   <article class="entry">
-    <p class="entry-meta">2023 / embedded audio</p>
-    <h3><a href="{{ '/tinyvocos-companion/' | relative_url }}">TinyVOCOS: Neural Vocoders on MCUs</a></h3>
+    <p class="entry-meta">2024 / embedded audio / IS2 2024</p>
+    <h3><a href="{{ '/tinyvocos-companion/' | relative_url }}">TinyVocos: Neural Vocoders on MCUs</a></h3>
     <p>A compact neural vocoder architecture for microcontroller deployment, exploring quality and resource trade-offs for edge speech synthesis.</p>
     <p class="entry-links">
       <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
       <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
     </p>
+  </article>
+</div>
+
+## recent
+
+<div class="entry-list">
+  <article class="entry">
+    <p class="entry-meta">2026 / abstract / EUBIRECO 2026</p>
+    <h3>Beyond independent observers: graph-based modeling of fine-grained biodiversity occupancy dynamics in acoustic networks</h3>
+    <p>Abstract presentation, EUBIRECO 2026.</p>
   </article>
 </div>
 
