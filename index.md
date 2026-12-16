@@ -20,7 +20,7 @@ permalink: /
 
 <ul class="plain-list">
   <li><span class="muted">FBK</span> — Signal Processing Researcher</li>
-  <li><span class="muted">University of Trento</span> — PhD Candidate, Electrical and Computer Engineering</li>
+  <li><span class="muted">University of Trento</span> — PhD Candidate, Information Engineering</li>
   <li><span class="muted">University of Trento</span> — Teaching Assistant, Introduction to Computer Programming (C++) and Computer Architectures</li>
 </ul>
 
@@ -57,11 +57,11 @@ permalink: /
 
   <article class="entry">
     <p class="entry-meta">2024 / embedded audio / IS2 2024</p>
-    <h3><a href="{{ '/tinyvocos-companion/' | relative_url }}">TinyVocos: Neural Vocoders on MCUs</a></h3>
+    <h3><a href="{{ '/tinyvocos-companion' | relative_url }}">TinyVocos: Neural Vocoders on MCUs</a></h3>
     <p>A compact neural vocoder architecture for microcontroller deployment, exploring quality and resource trade-offs for edge speech synthesis.</p>
     <p class="entry-links">
       <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
-      <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
+      <a href="{{ '/tinyvocos-companion' | relative_url }}">project page</a>
     </p>
   </article>
 </div>
@@ -79,7 +79,7 @@ permalink: /
 ## education
 
 <ul class="plain-list">
-  <li><span class="muted">2023–2026</span> — PhD, Electrical and Computer Engineering, University of Trento</li>
+  <li><span class="muted">2023–2026</span> — PhD, Information Engineering, University of Trento</li>
   <li><span class="muted">2021–2023</span> — MS, Information and Computer Engineering, University of Bologna</li>
   <li><span class="muted">2018–2021</span> — BS, Computer Science, University of Milano-Bicocca</li>
 </ul>

@@ -38,7 +38,7 @@ permalink: /projects/
     <h3>TinyVocos</h3>
     <p>A scalable neural vocoder architecture for small-footprint edge devices. The project investigates the quality/performance trade-off for speech synthesis on microcontrollers, with attention to memory, latency, and power.</p>
     <p class="entry-links">
-      <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
+      <a href="{{ '/tinyvocos-companion' | relative_url }}">project page</a>
       <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
     </p>
     <p class="note">Publication: 2024 IEEE 5th International Symposium on the Internet of Sounds (IS2).</p>

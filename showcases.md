@@ -13,10 +13,10 @@ permalink: /showcases/
 <div class="entry-list">
   <article class="entry">
     <p class="entry-meta">audio / embedded synthesis</p>
-    <h3><a href="{{ '/tinyvocos-companion/' | relative_url }}">TinyVOCOS audio samples</a></h3>
+    <h3><a href="{{ '/tinyvocos-companion' | relative_url }}">TinyVOCOS audio samples</a></h3>
     <p>Reference and synthesized clips from the TinyVOCOS MCU vocoder experiments, including LibriTTS and Tacotron2 prompt examples.</p>
     <p class="entry-links">
-      <a href="{{ '/tinyvocos-companion/' | relative_url }}">open</a>
+      <a href="{{ '/tinyvocos-companion' | relative_url }}">open</a>
     </p>
   </article>
 </div>

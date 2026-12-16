@@ -16,7 +16,7 @@
 }
 
 html {
-  font-size: 17px;
+  font-size: 16px;
   scroll-behavior: smooth;
 }
 
@@ -24,7 +24,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   line-height: 1.72;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -71,20 +71,7 @@ li + li {
   margin-top: 0.35rem;
 }
 
-h1,
-h2,
-h3,
-h4,
-.site-title,
-.site-nav,
-.meta,
-.footer-links,
-.footer-note,
-.entry-meta,
-.entry-links,
-label {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-}
+
 
 h1,
 h2,
@@ -131,7 +118,6 @@ hr {
 
 code,
 pre {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.9em;
 }
 
@@ -337,7 +323,6 @@ blockquote {
 }
 
 .inline-links {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.84rem;
   color: var(--muted);
   margin-top: 1.75rem;
@@ -379,7 +364,6 @@ blockquote {
 .back-link {
   display: inline-block;
   margin-bottom: 2rem;
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.82rem;
   color: var(--muted);
   text-decoration: none;
@@ -405,7 +389,6 @@ td {
 }
 
 th {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--muted);
@@ -423,7 +406,6 @@ figure.audio-item {
 }
 
 figcaption {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.78rem;
   color: var(--muted);
   margin-bottom: 0.5rem;
@@ -496,10 +478,7 @@ figcaption {
     gap: 1rem;
   }
 
-  .avatar {
-    width: 96px;
-    height: 96px;
-  }
+.avatar { width: 96px; height: 96px; }
 
   h2 {
     margin-top: 2.5rem;
@@ -531,7 +510,6 @@ figcaption {
   td::before {
     content: attr(data-label);
     display: block;
-    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     font-size: 0.74rem;
     color: var(--muted);
     margin-bottom: 0.35rem;

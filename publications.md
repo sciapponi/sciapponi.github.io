@@ -65,7 +65,7 @@ permalink: /publications/
     <p>S Ciapponi, F Paissan, A Ancilotto, E Farella</p>
     <p class="entry-links">
       <a href="https://ieeexplore.ieee.org/document/10704173">paper</a>
-      <a href="{{ '/tinyvocos-companion/' | relative_url }}">project page</a>
+      <a href="{{ '/tinyvocos-companion' | relative_url }}">project page</a>
     </p>
   </article>
 </div>
