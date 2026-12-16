@@ -14,11 +14,12 @@ permalink: /publications/
 
 <div class="entry-list">
   <article class="entry">
-    <p class="entry-meta">ICASSP 2026 (2026 IEEE International Conference on Acoustics, Speech and ...)</p>
+    <p class="entry-meta">ICASSP 2026 (2026 IEEE International Conference on Acoustics, Speech and Signal Processing)</p>
     <h3>Enabling multi-species bird classification on low-power bioacoustic loggers</h3>
     <p>S Ciapponi, L Mannini, J Scanferla, M Anderle, E Farella</p>
     <p class="entry-links">
-      <a href="https://arxiv.org/abs/2509.20103">paper</a>
+      <a href="https://arxiv.org/abs/2509.20103">arxiv</a>
+      <a href="https://ieeexplore.ieee.org/abstract/document/11463679">paper</a>
     </p>
   </article>
 
@@ -26,6 +27,10 @@ permalink: /publications/
     <p class="entry-meta">arXiv:2609.37540</p>
     <h3>Rate-Agnostic Bioacoustics: Heterogeneous Multi-Taxa Classification with Continuous Filterbanks and Fourier Neural Operators</h3>
     <p>S Ciapponi, FAD Rı, N Conci, E Farella</p>
+    <p class="entry-links">
+      <a href="https://arxiv.org/pdf/2609.37540">arxiv</a>
+    </p>
+
   </article>
 
   <article class="entry">
