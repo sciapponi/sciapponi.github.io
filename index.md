@@ -5,9 +5,16 @@ permalink: /
 ---
 
 <div class="intro">
-  <p class="meta-line">signal processing / edge ai / conservation tech</p>
-  <h1>Stefano Ciapponi</h1>
-  <p class="lead">I build end-to-end signal processing systems for resource-constrained devices, with a focus on bioacoustics, embedded audio, and efficient neural inference.</p>
+  <div class="intro-header">
+    {% if site.author.avatar %}
+    <img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}" width="120" height="120" decoding="async">
+    {% endif %}
+    <div class="intro-copy">
+      <p class="meta-line">signal processing / edge ai / conservation tech</p>
+      <h1>Stefano Ciapponi</h1>
+      <p class="lead">I build end-to-end signal processing systems for resource-constrained devices, with a focus on bioacoustics, embedded audio, and efficient neural inference.</p>
+    </div>
+  </div>
   <p class="prose">I am a Signal Processing Researcher at Fondazione Bruno Kessler (FBK) and a PhD candidate at the University of Trento. My work sits between algorithm design and deployment: models, DSP, and systems that need to run in the field.</p>
   <p class="inline-links">
     <a href="mailto:{{ site.author.email }}">email</a>

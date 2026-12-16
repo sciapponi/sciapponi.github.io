@@ -1,11 +1,11 @@
 :root {
-  --bg: #182026;
-  --surface: #1f2a32;
-  --border: #2b3a44;
-  --text: #dce5e2;
-  --muted: #8fa3a0;
-  --accent: #5fa89b;
-  --accent-hover: #86c7ba;
+  --bg: #141c22;
+  --surface: #1b272f;
+  --border: #35505d;
+  --text: #e8f0ee;
+  --muted: #a6bcb7;
+  --accent: #58c7ae;
+  --accent-hover: #8ae0cc;
 }
 
 *,
@@ -33,6 +33,10 @@ img,
 audio,
 video {
   max-width: 100%;
+}
+
+img {
+  display: block;
 }
 
 a {
@@ -188,6 +192,7 @@ blockquote {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
+  text-decoration-color: var(--accent);
 }
 
 .page-content {
@@ -207,6 +212,29 @@ blockquote {
 
 .intro {
   margin-bottom: 2.5rem;
+}
+
+.intro-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  filter: saturate(0.82) contrast(1.08) brightness(0.98);
+  box-shadow: 0 0 0 1px rgba(88, 199, 174, 0.08);
+}
+
+.intro-copy {
+  min-width: 0;
 }
 
 .intro .meta-line {
@@ -432,6 +460,16 @@ figcaption {
 
   .site-nav {
     justify-content: flex-start;
+  }
+
+  .intro-header {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .avatar {
+    width: 96px;
+    height: 96px;
   }
 
   h2 {
