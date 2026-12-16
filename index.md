@@ -10,7 +10,7 @@ permalink: /
     <img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}" width="120" height="120" decoding="async">
     {% endif %}
     <div class="intro-copy">
-      <p class="meta-line">signal processing / edge ai / conservation tech</p>
+      <p class="meta-line">signal processing / conservation tech / embedded systems </p>
       <h1>Stefano Ciapponi</h1>
       <p class="lead">I build end-to-end signal processing systems for resource-constrained devices, with a focus on bioacoustics, embedded audio, and efficient neural inference.</p>
     </div>

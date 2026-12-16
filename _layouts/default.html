@@ -13,7 +13,14 @@
   <body>
     <div class="site-shell">
       <header class="site-header">
-        <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <div class="site-brand">
+          <a class="site-brand-link" href="{{ '/' | relative_url }}">
+            {% if site.author.avatar %}
+            <img class="site-avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}" width="56" height="56" decoding="async">
+            {% endif %}
+            <span class="site-title">{{ site.title }}</span>
+          </a>
+        </div>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>home</a>
           <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects' %} aria-current="page"{% endif %}>projects</a>
