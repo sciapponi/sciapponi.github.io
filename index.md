@@ -27,7 +27,7 @@ permalink: /
 ## research focus
 
 <div class="prose">
-  <p>Algorithm-system co-design for temporal signals on edge hardware. Current work includes on-device bioacoustic monitoring, neural audio codec evaluation for low-resource pipelines, and compact neural vocoders for embedded speech synthesis.</p>
+  <p>I build cyber-physical systems for quantitative ecology, starting from the ecological question rather than treating sensing or models in isolation. Combining quantitative ecology, signal processing, and resource-constrained edge systems, I work on ecoacoustic monitoring, multi-node information fusion, and adaptive sensing where field observations shape how systems sample and respond, alongside signal processing on distributed wireless sensor networks.</p>
 </div>
 
 ## selected work
